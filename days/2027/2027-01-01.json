@@ -1,0 +1,10 @@
+{
+  "format": 2,
+  "day": "2027-01-01",
+  "row_count": 10,
+  "first_id": "85",
+  "last_id": "94",
+  "day_sha256": "0718f94686fae87cf37a38ce6b4a5020471ffc54f366dfa50503715976713333",
+  "prev_sha256": "d4fd773764b1090515f3f71c7526428b1b1ba507ea0f22ee79a1b3867037912e",
+  "chain_sha256": "e5b590ed2afb7d57d3aa399e57b0fa5ca14a7f6d1ecb88d5461fa1f361923737"
+}
